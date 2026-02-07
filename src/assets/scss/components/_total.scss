@@ -1,0 +1,21 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables";
+
+.total {
+  @include mixins.flex($direction: row, $gap: 30px);
+  border-top: 1px solid gray;
+  padding-top: 10px;
+  margin-top: 30px;
+
+  &__all {
+    color: variables.$primary-color;
+  }
+
+  &__completed {
+    color: variables.$danger-color;
+  }
+
+  &__uncompleted {
+    color: green;
+  }
+}

@@ -1,0 +1,22 @@
+@use "./abstracts/mixins";
+@use "./abstracts/variables";
+
+@use "./base/reset";
+
+@use "./components/app";
+@use "./components/addTodo";
+@use "./components/todoList";
+@use "./components/total";
+
+@use "./utilities/button";
+
+body {
+  background: variables.$background-color;
+  padding: 0 30%;
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    padding: 0 10%;
+  }
+}

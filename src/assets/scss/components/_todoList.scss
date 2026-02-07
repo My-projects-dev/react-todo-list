@@ -1,0 +1,49 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables";
+
+.todo_list {
+  overflow-y: auto;
+  max-height: 55vh;
+  padding-right: 10px;
+  scrollbar-color: turquoise auto;
+}
+
+.todo_list_item {
+  @include mixins.flex($direction: row, $justify: space-between);
+  width: 100%;
+  margin: 10px 0;
+  &__text {
+    margin: 0 10px;
+    &--completed {
+      text-decoration: line-through;
+    }
+  }
+  &__button_group {
+    @include mixins.flex($direction: row, $justify: space-between, $gap: 5px);
+  }
+
+  &__edit_input {
+    width: 100%;
+    background-color: turquoise;
+    border-radius: 4px;
+    padding: 4px;
+    border: none;
+    resize: vertical;
+  }
+
+  &__edit_button {
+    background-color: variables.$warning-color;
+  }
+
+  &__delete_button {
+    background-color: variables.$danger-color;
+  }
+
+  &__save_button {
+    background-color: variables.$success-color;
+  }
+
+  &__cancel_button {
+    background-color: variables.$secondary-color;
+  }
+}

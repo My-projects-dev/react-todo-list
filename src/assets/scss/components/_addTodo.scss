@@ -1,0 +1,20 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables";
+
+.add_todo {
+  @include mixins.flex($direction: row);
+  margin-bottom: 30px;
+
+  &__input {
+    width: 100%;
+    background-color: turquoise;
+    border-radius: 10px;
+    height: 24px;
+    padding: 10px;
+    border: none;
+  }
+
+  &__add_button {
+    background-color: variables.$success-color;
+  }
+}
